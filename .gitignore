@@ -1,0 +1,79 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- IDE / Editor ---
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# --- .NET / Visual Studio ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+**/logs/
+*.log
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.DotSettings.user
+
+# --- Node / Frontend (ecommerceui) ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm
+.pnpm-store/
+.yarn/
+!.yarn/releases/
+!.yarn/plugins/
+!.yarn/sdks/
+!.yarn/versions/
+
+# --- Test & coverage ---
+[Tt]est[Rr]esults/
+coverage/
+*.coverage
+*.coveragexml
+
+# --- Secrets & local config (never commit) ---
+.env
+.env.*
+!.env.example
+secrets.json
+**/appsettings.*.local.json
+**/appsettings.Local.json
+*.pfx
+*.key
+
+# --- Database ---
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# --- Docker / tooling ---
+.docker/
+
+# --- Misc project-local ---
+yapilacak.txt
+/tests
+
+# --- Cursor / AI (optional local) ---
+.cursor/
